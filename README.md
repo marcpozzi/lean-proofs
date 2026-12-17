@@ -1,19 +1,75 @@
-# Lean proofs for four papers
+# Four questions about what local rules can tell us
 
-A Lean 4 library for exploring local recovery on graphs, counting homomorphisms into finite groups, separating covers and maximal independent sets. Start with the [index of 616 declarations](Theorems.tsv) or follow one of the examples below. Each row names its paper, file and Lean declaration.
+Can five neighbors recover a missing symbol? Can pairwise checks stop every possible addition to a set? These four AI-assisted preprints by [Marcos Pozzi](https://marcospozzi.com/) explore how much you can deduce from limited information.
 
-[Marcos Pozzi](https://marcospozzi.com/) · Math Genesis · Apache 2.0 · Lean 4.36.0
+**[Run the checks](#reproduce-the-checks)** · [Browse 616 declarations](Theorems.tsv) · [Try one proof](#try-a-proof) · Lean 4.36.0 · [Apache 2.0](LICENSE)
 
-## What is formalized?
+The papers have not been peer reviewed. The index includes supporting lemmas. Each section identifies what Lean checks and what still depends on a written argument.
 
-| Paper | Entry points | Indexed |
-|---|---|---:|
-| [Guessing numbers and abelian rigidity](https://marcospozzi.com/guessing-numbers/) | [Albert graph equality cases](MathDiscovery/GuessingNumbers/GammaFamilyRigidity.lean), [Higman–Sims and related graph bounds](MathDiscovery/BreakthroughPaths/SRGAndQuantumStorage.lean), [Clebsch rigidity](MathDiscovery/StorageCodeRigidity.lean) | 158 |
-| [Homomorphisms to finite groups](https://marcospozzi.com/finite-group-maps/) | [Binary presentations](MathDiscovery/GroupMaps/Binary.lean), [machine reductions](MathDiscovery/GroupMaps/Machine/Simulate.lean), [prime powers](MathDiscovery/GroupMaps/PrimePower.lean) | 455 |
-| [The sharp quadratic threshold](https://marcospozzi.com/separating-covers/) | [Moving free mass](MathDiscovery/CoverTransfer.lean) proves a transfer lemma. The global threshold and counting arguments use additional written proofs and [separate computations](https://marcospozzi.com/separating-covers/ThresholdChecks.zip). | 1 |
-| [Small maximal independent sets](https://marcospozzi.com/maximal-independent-sets/) | [Rational recovery](MathDiscovery/FrozenReports.lean) proves local maximality in two formulations. The asymptotic construction and extremal conclusions remain written arguments. | 2 |
+## 1. Can more symbols make a perfect strategy impossible?
 
-The counts refer to declarations in the index. They include supporting lemmas. Some modules contain further results. The papers are AI-assisted preprints. The Lean statements specify precisely what was checked. Correspondence with the paper, novelty and priority require separate review.
+Imagine a network of storage devices. Each must be able to reconstruct its own lost symbol by reading only its neighbors. How many different messages can you store this way? In the equivalent guessing game, each player sees their neighbors’ symbols and tries to guess their own. A message counts when **everyone is right**.
+
+![Two rows of players on Albert graphs. With 24 players only the binary alphabet reaches its bound among the two choices. With 28 players only the ternary alphabet does.](figures/alphabet.png)
+
+On Albert’s graphs with $4m$ players, at most $q^{3m-2}$ messages work over $q$ symbols. The surprise is **when equality is possible**. For $m \ge 4$ and $q \ge 2$, every prime factor of $q$ must divide $m-4$, and that condition suffices. With 24 players the relevant number is 2. With 28 it is 3. Each alphabet is measured against its own bound.
+
+Why should primes matter? At equality, even arbitrary guessing rules hide an addition law. Relabel the symbols separately at each vertex and the winning messages obey a single abelian group’s neighbor-sum equations.
+
+The paper also narrows the upper bound on the 100-player Higman–Sims graph from $q^{78}$ to **$q^{77}$**, matching a construction for every odd alphabet size. The binary optimum is still open in this work.
+
+**Lean · 158 indexed declarations.** Inspect the [two reversals and prime test](MathDiscovery/GuessingNumbers/GammaFamilyRigidity.lean#L2822-L2873), [Clebsch rigidity](MathDiscovery/StorageCodeRigidity.lean) and [graph bounds](MathDiscovery/BreakthroughPaths/SRGAndQuantumStorage.lean).
+
+[Play the 16-player game](https://marcospozzi.com/guessing-numbers/) · [Read the paper](https://marcospozzi.com/guessing-numbers/GuessingNumbers.pdf)
+
+## 2. Why is reaching all eight symmetries harder than reaching one?
+
+Take the eight symmetries of a square. Follow corner **A** through a clockwise quarter-turn and a reflection in the vertical axis. Swap the order and A ends up in the opposite corner. Mathematicians call a group where order can matter *nonabelian*.
+
+![Starting with A at top left, rotating clockwise then reflecting leaves A at top left. Reflecting then rotating sends A to bottom right.](figures/square.png)
+
+Now someone gives you generators and equations. Can you assign a symmetry to each generator so all the equations hold? Sending everything to the identity always works. Two small changes to that question give different complexity classifications.
+
+| What must the assigned elements generate? | For the square | For a fixed finite target in general |
+|---|---|---|
+| More than the identity | Polynomial time | Polynomial time for solvable groups, NP-complete otherwise |
+| The entire target | NP-complete | Polynomial time for abelian groups, NP-complete otherwise |
+
+The square’s group is solvable but nonabelian. **Changing only the coverage requirement** moves it across the boundary. The input that grows is the list of generators and relations. The target always has eight elements in this example.
+
+**Lean · 455 indexed declarations.** Explore the [solvable case](MathDiscovery/GroupMaps/Decision/Solvable.lean), [hardness reductions](MathDiscovery/GroupMaps/Decision/SATResult.lean) and [counting modulo prime powers](MathDiscovery/GroupMaps/PrimePower.lean). The paper explains how the operation counts translate to bit costs.
+
+[Try the square](https://marcospozzi.com/finite-group-maps/) · [Read the paper](https://marcospozzi.com/finite-group-maps/FiniteGroupMaps.pdf)
+
+## 3. How much does a broken pattern cost?
+
+Two switches can both be off, but they cannot both be on. “A on” conflicts with “A off” and with “B on”. Yet “A off” and “B on” can be true together. This three-statement pattern prevents conflicts from behaving like groups of mutually exclusive answers.
+
+![The middle statement conflicts with both ends, which are compatible. If each statement occurs with probability at least ten percent, the excess is at least 0.01 nats.](figures/conflicts.png)
+
+Suppose each state reports every true statement, and every pair of distinct states has conflicting statements separating them. Charge $-\ln p$ for reporting a statement of probability $p$. The excess $\Delta$ is the average bill minus the entropy of the state.
+
+If all three statements in such a pattern occur with probability at least $t$, the paper gives **$\Delta \ge t^2$**, with best possible universal coefficient 1. Read it backwards. Below 0.01 nats, statements occurring at least 10% of the time must fall into groups with all conflicts inside groups and none between them.
+
+A separate counting result gives a concrete gap. On 12 vertices, the largest possible number of maximal independent sets of size three is **64**, and the next largest is **60**. Three disjoint four-vertex cliques give 64 choices. One edge between cliques spoils four. The harder part is ruling out 61, 62 and 63 for *every* graph.
+
+**Lean · 1 indexed lemma.** [Moving weight between reports](MathDiscovery/CoverTransfer.lean#L55) is formalized. The full threshold uses a written proof and exact computations. The counting argument is in the paper.
+
+[Read the paper](https://marcospozzi.com/separating-covers/ThresholdRevised.pdf) · [Run both exact checks](https://marcospozzi.com/separating-covers/ThresholdChecks.zip) · [Instructions](https://marcospozzi.com/separating-covers/)
+
+## 4. How many ways can a small set block every other choice?
+
+Pick vertices with no edge between them. The set is **maximal** when you cannot add even one more vertex. In this toy example, neighboring columns connect dots with different letters. Pick all three A’s and check what happens to every other dot.
+
+![Three columns each contain A, B and C. The chosen A vertices are independent. Every unchosen vertex is joined to a chosen A by a highlighted edge.](figures/maximal.png)
+
+How many such sets of exactly 16 vertices can a triangle-free graph on $n$ vertices have? A conjectured upper bound grew like $n^8$. The paper proposes examples with **at least $n^{10-o(1)}$** such sets, contradicting that prediction.
+
+The bridge back to the guessing game is recovery. Replace letters with vectors and start with many assignments in which each vector is determined by its neighbors. Fix certain inner products along edges. Those pairwise checks rule out every alternative at a single position. This turns recoverable messages into maximal sets. The little diagram illustrates blocking only. The large count comes from the vector construction.
+
+**Lean · 2 indexed lemmas.** [Local maximality](MathDiscovery/FrozenReports.lean#L48) and its [profile formulation](MathDiscovery/FrozenReports.lean#L71) exclude a compatible replacement. The graph construction and asymptotic count have written proofs.
+
+[See the 16-part example](https://marcospozzi.com/maximal-independent-sets/) · [Read the argument on pages 2–3](https://marcospozzi.com/maximal-independent-sets/FrozenReports.pdf#page=2)
 
 ## Reproduce the checks
 
