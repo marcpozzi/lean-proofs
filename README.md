@@ -1,12 +1,36 @@
-# Four questions about what local rules can tell us
+# Five questions about what local rules can tell us
 
-Can five neighbors recover a missing symbol? Can pairwise checks stop every possible addition to a set? These four AI-assisted preprints by [Marcos Pozzi](https://marcospozzi.com/) explore how much you can deduce from limited information.
+Can five neighbors recover a missing symbol? Can pairwise checks stop every possible addition to a set? These five AI-assisted preprints by [Marcos Pozzi](https://marcospozzi.com/) explore how much you can deduce from limited information.
 
-**[Run the checks](#reproduce-the-checks)** · [Browse 616 declarations](Theorems.tsv) · [Try one proof](#try-a-proof) · Lean 4.36.0 · [Apache 2.0](LICENSE)
+**[Run the checks](#reproduce-the-checks)** · [Browse 616 declarations from the first four papers](Theorems.tsv) · [Try one proof](#try-a-proof) · Lean 4.36.0 · [Apache 2.0](LICENSE)
 
 The papers have not been peer reviewed. The index includes supporting lemmas. Each section identifies what Lean checks and what still depends on a written argument.
 
-## 1. Can more symbols make a perfect strategy impossible?
+## Choose a project
+
+| Project | What to look for |
+| --- | --- |
+| [Alphabet spectra](alphabet-spectra/) | Nine Lean modules and independent finite checks |
+| [Guessing numbers](guessing-numbers/) | 158 indexed declarations on recovery and rigidity |
+| [Finite group maps](finite-group-maps/) | 455 indexed declarations on decision and counting |
+| [Separating covers](separating-covers/) | One weight transfer lemma |
+| [Maximal independent sets](maximal-independent-sets/) | Two local maximality lemmas |
+
+## When does a larger alphabet hurt?
+
+On one graph with 81 players, each player sees only their neighbors’ symbols. The team wins if everyone guesses their own symbol. Three mutually nonadjacent players force an upper bound of $s^{78}$ winning assignments over an alphabet of size $s$. Can the team reach it?
+
+| Symbols | 3 | 9 | 27 | 81 | 243 | 729 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Reach the bound? | No | **Yes** | No | **Yes** | No | **Yes** |
+
+The graph detects **powers of nine**. More generally, for every prime power $q \ge 4$, there is a graph whose bound is attained precisely at positive powers of $q$ among alphabets of size at least two. Players can use arbitrary rules.
+
+[Try the example](https://marcospozzi.com/alphabet-spectra/) · [Read the Lean proof](alphabet-spectra/MathDiscovery/AgreementCalculus/UniversalAllOddGraphFields.lean) · [Reproduce the result](alphabet-spectra/README.md) · [Archived supplement](https://doi.org/10.5281/zenodo.25367035)
+
+The Lean theorem establishes the alphabet criterion. Connectivity and the index-coding consequence are written arguments.
+
+## Can more symbols make a perfect strategy impossible?
 
 Imagine a network of storage devices. Each must be able to reconstruct its own lost symbol by reading only its neighbors. How many different messages can you store this way? In the equivalent guessing game, each player sees their neighbors’ symbols and tries to guess their own. A message counts when **everyone is right**.
 
@@ -22,7 +46,7 @@ The paper also narrows the upper bound on the 100-player Higman–Sims graph fro
 
 [Play the 16-player game](https://marcospozzi.com/guessing-numbers/) · [Read the paper](https://marcospozzi.com/guessing-numbers/GuessingNumbers.pdf)
 
-## 2. Why is reaching all eight symmetries harder than reaching one?
+## Why is reaching all eight symmetries harder than reaching one?
 
 Take the eight symmetries of a square. Follow corner **A** through a clockwise quarter-turn and a reflection in the vertical axis. Swap the order and A ends up in the opposite corner. Mathematicians call a group where order can matter *nonabelian*.
 
@@ -41,7 +65,7 @@ The square’s group is solvable but nonabelian. **Changing only the coverage re
 
 [Try the square](https://marcospozzi.com/finite-group-maps/) · [Read the paper](https://marcospozzi.com/finite-group-maps/FiniteGroupMaps.pdf)
 
-## 3. How much does a broken pattern cost?
+## How much does a broken pattern cost?
 
 Two switches can both be off, but they cannot both be on. “A on” conflicts with “A off” and with “B on”. Yet “A off” and “B on” can be true together. This three-statement pattern prevents conflicts from behaving like groups of mutually exclusive answers.
 
@@ -57,7 +81,7 @@ A separate counting result gives a concrete gap. On 12 vertices, the largest pos
 
 [Read the paper](https://marcospozzi.com/separating-covers/ThresholdRevised.pdf) · [Run both exact checks](https://marcospozzi.com/separating-covers/ThresholdChecks.zip) · [Instructions](https://marcospozzi.com/separating-covers/)
 
-## 4. How many ways can a small set block every other choice?
+## How many ways can a small set block every other choice?
 
 Pick vertices with no edge between them. The set is **maximal** when you cannot add even one more vertex. In this toy example, neighboring columns connect dots with different letters. Pick all three A’s and check what happens to every other dot.
 
@@ -73,16 +97,23 @@ The bridge back to the guessing game is recovery. Replace letters with vectors a
 
 ## Reproduce the checks
 
+The original four projects share [MathDiscovery](MathDiscovery/). Each folder includes its own Lean entry point, declaration index and standalone source package. Alphabet spectra has an independent build with its original source hashes.
+
 Install [elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. The first run needs internet access for the Lean toolchain, pinned packages and Mathlib cache.
 
 ```sh
-git clone https://github.com/marcpozzi/lean-proofs.git
-cd lean-proofs
+git clone https://github.com/marcpozzi/math.git
+cd math
 lake exe cache get
 python3 -B verify.py
+
+cd alphabet-spectra
+python3 check.py
+lake exe cache get
+lake env python3 rebuild.py
 ```
 
-The [checker](verify.py) builds the library, runs [Audit.lean](Audit.lean) and checks all 616 axiom reports. It rejects missing results, duplicate declarations and axioms outside `propext`, `Classical.choice` and `Quot.sound`. To inspect the reports directly, run `lake env lean Audit.lean` after building. For a smaller first test, run `lake env lean MathDiscovery/FrozenReports.lean` after fetching the cache.
+For the first four papers, the [checker](verify.py) builds the library, runs [Audit.lean](Audit.lean) and checks all 616 axiom reports. It rejects missing results, duplicate declarations and axioms outside `propext`, `Classical.choice` and `Quot.sound`. To inspect the reports directly, run `lake env lean Audit.lean` after building. For a smaller first test, run `lake env lean MathDiscovery/FrozenReports.lean` after fetching the cache.
 
 ## Try a proof
 
