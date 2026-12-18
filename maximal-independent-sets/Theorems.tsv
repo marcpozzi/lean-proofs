@@ -1,0 +1,3 @@
+paper	source	declaration
+maximal-independent-sets	../MathDiscovery/FrozenReports.lean	FrozenReports.maximal
+maximal-independent-sets	../MathDiscovery/FrozenReports.lean	FrozenReports.profileMaximal
