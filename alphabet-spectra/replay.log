@@ -1,0 +1,539 @@
+MathDiscovery/InformationGeometryCore.lean 0  
+MathDiscovery/EmergentGeometryStability.lean 0  
+MathDiscovery/CausalPolymatroidZigZag.lean 0  
+MathDiscovery/StorageCodeRigidity.lean 0  
+MathDiscovery/InformationForcedAlgebra/AG34MatroidEmergence.lean 0  
+MathDiscovery/InformationForcedAlgebra/PureGraphF4Rigidity.lean 0  
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean 0 MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:153:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.isMissingDir_iff`:
+  [Field K]
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:158:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.isMissingDir_not_zero`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:161:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.isMissingDir_vsmul`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:168:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.vadd_comm`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:172:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.vadd_assoc`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:180:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.vadd_zero`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:183:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.zero_vadd`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:186:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.zero_vsmul`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:189:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.one_vsmul`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:192:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.vsmul_vsmul`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:195:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.vsmul_vadd`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:199:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.add_vsmul`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:284:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dot3_vadd_right`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:287:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dot3_vsmul_right`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:305:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.det3_cyc`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:368:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.card_AG3Pt`:
+  [Field K]
+  [CharP K 2]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] [CharP K 2] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:371:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.mem_hyp_iff`:
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:478:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.card_stdBasis4`:
+  [CharP K 2]
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:589:48: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_mul, one_mul, zero_add, hval3, hU, char2_add_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:663:52: warning: This simp argument is unused:
+  or_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:687:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.klein4_orth_basis`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:775:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dot4_orth3Compl_first`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:780:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dot4_orth3Compl_second`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:785:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dot4_orth3Compl_third`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:793:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.orth4_expand`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:816:62: warning: This simp argument is unused:
+  Fin.reduceEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [M, Matrix.of_apply, Fin.isValue, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:829:8: warning: This simp argument is unused:
+  Fin.isValue
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mulVec, dotProduct, Fin.sum_univ_four, M, Matrix.of_apply, ev, dv, dot4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] rwa [dot4_comm]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+Try this:
+  [apply] rwa [dot4_comm]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+Try this:
+  [apply] rwa [dot4_comm]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+Try this:
+  [apply] rwa [dot4_comm]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+Try this:
+  [apply] rwa [dot4_comm]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+Try this:
+  [apply] rwa [dot4_comm]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:907:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:1000:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:999:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.frobSqrt_sq`:
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:1018:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.exists_notMem_of_card_lt`:
+  [Field K]
+  [CharP K 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] [CharP K 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:1778:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dot4_eq_dot3_hypNormal`:
+  [CharP K 2]
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP K 2] [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:1783:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.dirSum_hypNormal`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:1937:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:1971:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2040:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2067:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2233:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2174:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.lin_indep_of_cross3_ne_zero`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2244:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.cross3_vsmul_self`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2757:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2863:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2866:12: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:2998:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:3570:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.pg2K_ne_zero`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:3578:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.pg2K_cross3_ne_zero`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:3601:0: warning: automatically included section variable(s) unused in theorem `InformationForcedAlgebra.UniversalBinaryGraphFields.det3_eq_dot3_cross3`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4386:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.ptA_one`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4387:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.ptB_one`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4388:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.ptC_one`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4390:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.nc_p1_p2_p3`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4393:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.nc_of_fst_ne_zero`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4397:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.nc_of_snd_ne_zero`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4401:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.nc_of_thd_ne_zero`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:4405:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.pg2K_ne_of_val`:
+  [Fintype K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5029:62: warning: This simp argument is unused:
+  hq12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5032:62: warning: This simp argument is unused:
+  hq13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [hq23]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5032:68: warning: This simp argument is unused:
+  hq23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [hq13]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5035:62: warning: This simp argument is unused:
+  hq14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [hq24, hq34]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5035:68: warning: This simp argument is unused:
+  hq24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [hq14, hq34]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5035:74: warning: This simp argument is unused:
+  hq34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [hq14, hq24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5243:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_ptP1`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5246:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_ptP2`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5249:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_ptP3`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5252:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_ptA1`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5255:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_ptC1`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5258:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_ptB1`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5261:8: warning: automatically included section variable(s) unused in theorem `_private.MathDiscovery.InformationForcedAlgebra.UniversalBinaryGraphFields.0.InformationForcedAlgebra.UniversalBinaryGraphFields.diagPerm_scale`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5615:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5641:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5644:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5727:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5853:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean:5857:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false` 
+MathDiscovery/AgreementCalculus/UniversalOddGraphFields.lean 0  
+MathDiscovery/AgreementCalculus/UniversalAllOddGraphFields.lean 0  
+'AgreementCalculus.UniversalAllOddGraphFields.universal_all_prime_power_pure_graph_forcing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PASS 9 distinct modules, source hashes matched before and after

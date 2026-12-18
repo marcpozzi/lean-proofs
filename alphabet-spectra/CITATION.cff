@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Please cite the manuscript and this version of its proof supplement.
+title: Exact alphabet spectra for undirected guessing games (proof and software supplement)
+type: software
+authors:
+- family-names: Pozzi
+  given-names: Marcos
+version: 1.0.0
+license: Apache-2.0
+keywords:
+- Lean 4
+- guessing numbers
+- finite geometry
+- index coding

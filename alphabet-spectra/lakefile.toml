@@ -1,0 +1,19 @@
+name = "math_genesis"
+version = "0.1.0"
+defaultTargets = ["MathDiscovery"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "MathDiscovery"
+
+[[lean_lib]]
+name = "Exploration"

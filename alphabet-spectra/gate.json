@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "timestamp_utc": "2026-12-17T20:42:51.851722+00:00",
+  "module": "MathDiscovery.AgreementCalculus.UniversalAllOddGraphFields",
+  "declaration": "AgreementCalculus.UniversalAllOddGraphFields.universal_all_prime_power_pure_graph_forcing",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "allow_native_decide": false,
+  "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "git_commit": "a7a54230",
+  "file_hashes": {
+    "MathDiscovery/AgreementCalculus/UniversalAllOddGraphFields.lean": "a3981073daa7006bf9260b9019ce71462c9e1ff358520fbf6a90317c8c3d25d0",
+    "MathDiscovery/AgreementCalculus/UniversalOddGraphFields.lean": "77aacbc9d91284c5e5aa1f855d6b3bcd34170fc93b73a8652507bd0fd4bb9e22",
+    "MathDiscovery/InformationForcedAlgebra/PureGraphF4Rigidity.lean": "3710bc1811a337179766e9e127306f466122fc552bbe07dea7b70d6451dd6f6a",
+    "MathDiscovery/InformationForcedAlgebra/AG34MatroidEmergence.lean": "680ad1328408763d9a7f20612aa555031b234547eb5ca37ce94831e37d23135e",
+    "MathDiscovery/StorageCodeRigidity.lean": "7088abd8c5688392da9c326d83b3fb4f98e909aade5ca4ff63a3a8a0fbdccc27",
+    "MathDiscovery/CausalPolymatroidZigZag.lean": "425658d5c842eddf7bdf0b092e7507e46812b36df482bbffe44c7f1b86e8c186",
+    "MathDiscovery/EmergentGeometryStability.lean": "3b08b2c069800e411f9c9621dd78c86f368156a9164791b0040b9afa18281991",
+    "MathDiscovery/InformationGeometryCore.lean": "084a4a515b35fbfc5da93a87fd90b1347061a61e40dff3a11fa322ae7d503bfd",
+    "MathDiscovery/InformationForcedAlgebra/UniversalBinaryGraphFields.lean": "70e0c76182d0afe5a537fb7b10abb6eca25eef7b089ad09bd6ee16b9760d33e8"
+  },
+  "check_output": "AgreementCalculus.UniversalAllOddGraphFields.universal_all_prime_power_pure_graph_forcing : \u2200 (p : \u2115)\n  [Fact (Nat.Prime p)] (r : \u2115),\n  4 \u2264 p ^ r \u2192\n    \u2203 V x x G m,\n      0 < m \u2227\n        (\u2200 (S : Type) [inst : Fintype S] [DecidableEq S] (C : Finset (V \u2192 S)),\n            InformationForcedAlgebra.PureGraphF4Rigidity.IsRecoverableCode G C \u2192 C.card \u2264 Fintype.card S ^ m) \u2227\n          (\u2200 (S : Type) [inst : Fintype S] [DecidableEq S] [Nonempty S],\n              (\u2203 C, InformationForcedAlgebra.PureGraphF4Rigidity.IsRecoverableCode G C \u2227 C.card = Fintype.card S ^ m) \u2194\n                \u2203 d, Fintype.card S = (p ^ r) ^ d) \u2227\n            \u2200 (k : \u2115),\n              (\u2203 C, InformationForcedAlgebra.PureGraphF4Rigidity.IsRecoverableCode G C \u2227 C.card = (p ^ k) ^ m) \u2194 r \u2223 k\n'AgreementCalculus.UniversalAllOddGraphFields.universal_all_prime_power_pure_graph_forcing' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+}
